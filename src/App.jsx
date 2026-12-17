@@ -12,6 +12,10 @@ const skills = [
   { name: "Node.js", icon: "🟢", level: 60 },
   { name: "Express.js", icon: "🚀", level: 60 },
   { name: "MySQL", icon: "🗄️", level: 65 },
+  { name: "MongoDB", icon: "🍃", level: 60 },
+  { name: "Git", icon: "🔧", level: 70 },
+  { name: "GitHub", icon: "🐙", level: 75 },
+  { name: "JSON Server", icon: "🗄️", level: 70 },
 ];
 
 
@@ -51,6 +55,33 @@ const projects = [
     image: "/images/guess-game.png",
     github: "https://github.com/Hiral1704/Number-Guessing-Game",
     demo: "https://drive.google.com/file/d/15o3ECOcw3any8Aamv4bllrrTvKEES8Hp/view?usp=sharing"
+  },
+  {
+    title: "Employee Management System",
+    description:
+      "A full-stack employee management application that allows users to add, view, update and delete employee records with an easy-to-use interface.",
+    tech: ["Node.js", "Express.js", "EJS", "JavaScript", "CRUD Operations"],
+    image: "/images/emp_mana.png",
+    github: "https://github.com/Hiral1704/Employee_Management",
+    demo: "https://drive.google.com/file/d/1lOyuk_PX_1SpKWjqVZfUj6rrC1fb661S/view?usp=sharing",
+  },
+  {
+    title: "A.V. Jewellery E-commerce Website",
+    description:
+      "A full-stack jewellery e-commerce website with user authentication, product browsing, wishlist, shopping cart, checkout and order management. Includes an admin panel for managing products and orders.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT", "CSS"],
+    image: "/images/av_jwl.png",
+    github: "https://github.com/Hiral1704/AV-Jewellery",
+    demo: "https://drive.google.com/file/d/10esVMmRv_TVA1N7j5lZg8-NlEN2ntoUa/view?usp=sharing",
+  },
+  {
+    title: "BookStore Website",
+    description:
+      "A full-stack bookstore application with book management, user authentication and REST APIs. Allows users to browse books and manage book records through CRUD operations.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB"],
+    image: "/images/bookstore.png",
+    github: "https://github.com/Hiral1704/BookStore",
+    demo: "https://drive.google.com/file/d/1GwYAJfu_bQBKXNiOiVef8wFEx7rUmDej/view?usp=sharing",
   },
 ];
 
